@@ -1,0 +1,299 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+CA0000000000000000000001 = {isa = PBXBuildFile; fileRef = CA0000000000000000000002; };
+BA0000000000000000000001 = {isa = PBXBuildFile; fileRef = BA0000000000000000000002; };
+AF0000000000000000000001 = {isa = PBXBuildFile; fileRef = AF0000000000000000000002; };
+		000000000000000000000012 /* ArtworkRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000011 /* ArtworkRenderer.swift */; };
+		000000000000000000000014 /* ColorStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* ColorStudioApp.swift */; };
+		000000000000000000000016 /* DevelopmentChecks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* DevelopmentChecks.swift */; };
+		000000000000000000000018 /* DrawingEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* DrawingEditor.swift */; };
+		00000000000000000000001A /* NewArtworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* NewArtworkView.swift */; };
+		00000000000000000000001C /* PaintEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001B /* PaintEngine.swift */; };
+		00000000000000000000001E /* PaintModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001D /* PaintModels.swift */; };
+		000000000000000000000020 /* PhotoConversion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001F /* PhotoConversion.swift */; };
+		000000000000000000000022 /* PhotoCropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000021 /* PhotoCropView.swift */; };
+		000000000000000000000024 /* PhotoPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000023 /* PhotoPalette.swift */; };
+		000000000000000000000026 /* Regions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000025 /* Regions.swift */; };
+		000000000000000000000028 /* StudioSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000027 /* StudioSettings.swift */; };
+		00000000000000000000002A /* StudioStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000029 /* StudioStore.swift */; };
+		00000000000000000000002C /* StudioTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002B /* StudioTemplates.swift */; };
+		000000000000000000000091 /* Resources/MeadowFox.png in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000090 /* Resources/MeadowFox.png */; };
+AA0000000000000000000001 = {isa = PBXBuildFile; fileRef = AA0000000000000000000002; };
+AB0000000000000000000001 = {isa = PBXBuildFile; fileRef = AB0000000000000000000002; };
+AC0000000000000000000001 = {isa = PBXBuildFile; fileRef = AC0000000000000000000002; };
+AD0000000000000000000001 = {isa = PBXBuildFile; fileRef = AD0000000000000000000002; };
+AE0000000000000000000001 = {isa = PBXBuildFile; fileRef = AE0000000000000000000002; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+CA0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+BA0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioTheme.swift; sourceTree = "<group>"; };
+AF0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = folder; path = Resources/StudioUI; sourceTree = "<group>"; };
+		000000000000000000000005 /* ColorStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = ColorStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000011 /* ArtworkRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkRenderer.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* ColorStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorStudioApp.swift; sourceTree = "<group>"; };
+		000000000000000000000015 /* DevelopmentChecks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevelopmentChecks.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* DrawingEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingEditor.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* NewArtworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewArtworkView.swift; sourceTree = "<group>"; };
+		00000000000000000000001B /* PaintEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintEngine.swift; sourceTree = "<group>"; };
+		00000000000000000000001D /* PaintModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintModels.swift; sourceTree = "<group>"; };
+		00000000000000000000001F /* PhotoConversion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoConversion.swift; sourceTree = "<group>"; };
+		000000000000000000000021 /* PhotoCropView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCropView.swift; sourceTree = "<group>"; };
+		000000000000000000000023 /* PhotoPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPalette.swift; sourceTree = "<group>"; };
+		000000000000000000000025 /* Regions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regions.swift; sourceTree = "<group>"; };
+		000000000000000000000027 /* StudioSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioSettings.swift; sourceTree = "<group>"; };
+		000000000000000000000029 /* StudioStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioStore.swift; sourceTree = "<group>"; };
+		00000000000000000000002B /* StudioTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioTemplates.swift; sourceTree = "<group>"; };
+		000000000000000000000090 /* Resources/MeadowFox.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/MeadowFox.png; sourceTree = "<group>"; };
+AA0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = folder; path = Resources/ArtSetPapers; sourceTree = "<group>"; };
+AB0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NaturalMedia.swift; sourceTree = "<group>"; };
+AC0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = folder; path = Resources/ArtSetBrushes; sourceTree = "<group>"; };
+AD0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceBrushResources.swift; sourceTree = "<group>"; };
+AE0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtSetBrushMapping.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* ColorStudio */,
+				000000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* ColorStudio */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000011 /* ArtworkRenderer.swift */,
+				000000000000000000000013 /* ColorStudioApp.swift */,
+				000000000000000000000015 /* DevelopmentChecks.swift */,
+				000000000000000000000017 /* DrawingEditor.swift */,
+				000000000000000000000019 /* NewArtworkView.swift */,
+				00000000000000000000001B /* PaintEngine.swift */,
+AB0000000000000000000002,
+				00000000000000000000001D /* PaintModels.swift */,
+				00000000000000000000001F /* PhotoConversion.swift */,
+				000000000000000000000021 /* PhotoCropView.swift */,
+				000000000000000000000023 /* PhotoPalette.swift */,
+				000000000000000000000025 /* Regions.swift */,
+				000000000000000000000027 /* StudioSettings.swift */,
+				000000000000000000000029 /* StudioStore.swift */,
+				00000000000000000000002B /* StudioTemplates.swift */,
+				000000000000000000000090 /* Resources/MeadowFox.png */,
+BA0000000000000000000002,
+CA0000000000000000000002,
+AF0000000000000000000002,
+AA0000000000000000000002,
+AC0000000000000000000002,
+AD0000000000000000000002,
+AE0000000000000000000002,
+			);
+			path = ColorStudio;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* ColorStudio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000006 /* ColorStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000B /* Build configuration list for PBXNativeTarget "ColorStudio" */;
+			buildPhases = (
+				000000000000000000000007 /* Sources */,
+				000000000000000000000008 /* Frameworks */,
+				000000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ColorStudio;
+			productName = ColorStudio;
+			productReference = 000000000000000000000005 /* ColorStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 00000000000000000000000A /* Build configuration list for PBXProject "ColorStudio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000006 /* ColorStudio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000091 /* Resources/MeadowFox.png in Resources */,
+AF0000000000000000000001,
+CA0000000000000000000001,
+AA0000000000000000000001,
+AC0000000000000000000001,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+BA0000000000000000000001,
+				000000000000000000000012 /* ArtworkRenderer.swift in Sources */,
+				000000000000000000000014 /* ColorStudioApp.swift in Sources */,
+				000000000000000000000016 /* DevelopmentChecks.swift in Sources */,
+				000000000000000000000018 /* DrawingEditor.swift in Sources */,
+				00000000000000000000001A /* NewArtworkView.swift in Sources */,
+				00000000000000000000001C /* PaintEngine.swift in Sources */,
+AB0000000000000000000001,
+AD0000000000000000000001,
+AE0000000000000000000001,
+				00000000000000000000001E /* PaintModels.swift in Sources */,
+				000000000000000000000020 /* PhotoConversion.swift in Sources */,
+				000000000000000000000022 /* PhotoCropView.swift in Sources */,
+				000000000000000000000024 /* PhotoPalette.swift in Sources */,
+				000000000000000000000026 /* Regions.swift in Sources */,
+				000000000000000000000028 /* StudioSettings.swift in Sources */,
+				00000000000000000000002A /* StudioStore.swift in Sources */,
+				00000000000000000000002C /* StudioTemplates.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				DEVELOPMENT_TEAM = 532946PWMQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Canveso;
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo to make your own coloring page.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.2.13;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saja.colorstudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				DEVELOPMENT_TEAM = 532946PWMQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Canveso;
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo to make your own coloring page.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.2.13;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saja.colorstudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000A /* Build configuration list for PBXProject "ColorStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000B /* Build configuration list for PBXNativeTarget "ColorStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000E /* Debug */,
+				00000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,12 @@
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/Pods/
+**/xcuserdata/
+**/local.properties
+.env*
+*.p12
+*.mobileprovision
+*.keystore
+*.jks
+.DS_Store
